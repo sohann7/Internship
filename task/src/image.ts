@@ -1,0 +1,8 @@
+export {default as Pic} from "./assets/images/div1.png"
+export {default as Pic_2} from "./assets/images/Div2.png"
+export {default as Pic_3} from "./assets/images/div3.png"
+export {default as Pic_4} from "./assets/images/div4.png"
+export {default as first} from "./assets/images/first.png"
+export {default as wow} from "./assets/images/wow.png"
+export {default as pho} from "./assets/images/pic.png"
+export {default as phot} from "./assets/images/pic1.png"

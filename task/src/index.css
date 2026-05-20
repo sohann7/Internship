@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+
+@layer components{
+  .heading{
+    @apply text-3xl font-bold text-white;
+  }
+  .sub-heading{
+    
+    @apply text-2xl font-medium text-white;
+  }
+  .para{
+     @apply text-lg font-normal text-white;
+  }
+}
+
+.custom-rightColor {
+  background-color: #5492A0;
+}
+
+.custom-btRight{
+  background-color: #A88964;
+}
+
+.custom-btLeft{
+  background-color: #6C64A8;
+}
+
+@keyframes bounce-x {
+  0%   { transform: translateX(0); }
+  50%  { transform: translateX(10px); }
+  100% { transform: translateX(0); }
+}
+
+.group:hover .group-hover\:animate-bounce-x {
+  animation: bounce-x 1.2s ease-in-out infinite;}

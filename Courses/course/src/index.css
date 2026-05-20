@@ -1,0 +1,20 @@
+@import "tailwindcss";
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.box-color{
+  background:#F9EBEC;
+}
+
+@keyframes bounce-x {
+  0%   { transform: translateX(0); }
+  50%  { transform: translateX(10px); }
+  100% { transform: translateX(0); }
+}
+
+.group:hover .group-hover\:animate-bounce-x {
+  animation: bounce-x 1.2s ease-in-out infinite;
+}
